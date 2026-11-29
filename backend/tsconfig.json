@@ -1,0 +1,18 @@
+{
+"compilerOptions":{
+    "rootDir": "./src", // where you store your files
+    "outDir":"./dist", // where complied js goes
+    "module": "node16", // output format
+    "target": "es2024", // JavaScript version to compile
+    "esModuleInterop": true, // all0ws import x from 'y' syntax
+    //  with commonJS  modules
+    "strict": true, // Enable all strict type- checking
+    "skipLibCheck": true, // skip type- checking .d.ts  files
+    "moduleResolution": "node16", // how TS finds modules
+    "resolveJsonModule": true, // allow importing .json files
+    "forceConsistentCasingInFileNames": true, // priventing case-sensitive bugs
+},
+"include": ["src/**/*.ts"], //which files to compile
+"exclude": ["node_modules"], // which files to ignore
+
+}
